@@ -1,0 +1,2 @@
+# Forest-Plant-Identification-with-Safety-Categories-and-Uncertainty-Rejection
+MobileNetV2 plant classifier for 94 species (beneficial vs. harmful) with uncertainty rejection and safety overrides. After data cleaning and iNaturalist augmentation, it reaches 92.77% test accuracy, 0.9286 Macro-F1, and 95.48% harmful recall to cut toxic misclassifications—for educational use only, never foraging. Includes Grad-CAM.
